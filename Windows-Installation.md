@@ -50,7 +50,7 @@
 
 9. Checkout Sulley
 
-        C:\sulley_build>git clone https://Fitblip@github.com/OpenRCE/sulley.git
+        C:\sulley_build>git clone https://github.com/OpenRCE/sulley.git
         Cloning into 'sulley'...
         remote: Counting objects: 148, done.
         remote: Compressing objects: 100% (91/91), done.
