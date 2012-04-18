@@ -1,6 +1,7 @@
-These instructions are for Windows XP => Windows 7 using Python 2.7 (though other versions *should* work too) 
+**These instructions are for Windows XP => Windows 7 using Python 2.7 (though other versions *should* work too)**
 
-## Installation how-to (thanks to [louppen](http://louppen.wordpress.com/2011/06/22/installing-the-sulley-fuzzer-framework-on-windows-xp-professional-the-trial-and-error-way/) for the great starting point!)
+**Thanks to [louppen](http://louppen.wordpress.com/2011/06/22/installing-the-sulley-fuzzer-framework-on-windows-xp-professional-the-trial-and-error-way/) for the great starting point!**
+
 1. Download and install [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download)
   - Make sure to use pre-packaged repo catalogs and the old version! PyDasm barfs when compiling because MinGW32 removed support for -mno-cygwin! [Bug Report](http://bugs.python.org/issue12641)
   - Install both C AND ObjC compilers 
@@ -10,7 +11,7 @@ These instructions are for Windows XP => Windows 7 using Python 2.7 (though othe
 4. Update $PATH to include C:\Python27 and C:\MinGW\bin [KB article](http://support.microsoft.com/kb/310519)
 5. Checkout pydbg
 
-        C:\sulley_build>git clone https://github.com/OpenRCE/pydbg.git
+        C:\sulley_build>git clone https://Fitblip@github.com/Fitblip/pydbg.git
         Cloning into 'pydbg'...
         remote: Counting objects: 17, done.
         remote: Compressing objects: 100% (12/12), done.
