@@ -33,7 +33,7 @@
         Writing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
 
 7. Download and extract [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
-8. Build the extention and install it
+8. Build the extention and install it (beware of gcc version 4.7.x removed support for -mno-cygwin, see http://stackoverflow.com/q/6034390/333353 for a fix)
 
         C:\sulley_build\libdisasm\pydasm>python setup.py build_ext -c mingw32
         running build_ext
