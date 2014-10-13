@@ -4,7 +4,9 @@
 
 1. Download and install [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download)
   - Make sure to use pre-packaged repo catalogs and the old version! PyDasm barfs when compiling because MinGW32 removed support for -mno-cygwin! [Bug Report](http://bugs.python.org/issue12641)
-  - On the "Select Components" dialog check C++ Compiler and ObjC Compiler in addition to selected by default set
+  - On the "Select Components" dialog check C++ Compiler and ObjC Compiler in addition to selected 
+by default set
+  - If you having issues with the '-mno-cygwin' gcc Flags this might could help: [gccbinarys](https://github.com/develersrl/gccwinbinaries)
 2. Download and install [Python 2.7](http://www.python.org/ftp/python/2.7.2/python-2.7.2.msi) ([x64](http://www.python.org/ftp/python/2.7.2/python-2.7.2.amd64.msi))
 3. Download and install [Git for windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
  - Make sure it adds git to your path variable!
