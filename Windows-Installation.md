@@ -35,7 +35,7 @@ by default set
         Writing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
 
 7. Download and extract [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
-8. Build the extention and install it (beware of gcc version 4.7.x removed support for -mno-cygwin, see http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix)
+8. Build the extension and install it (beware of gcc version 4.7.x removed support for -mno-cygwin, see http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix)
 
         C:\sulley_build\libdisasm\pydasm>python setup.py build_ext -c mingw32
         running build_ext
@@ -97,6 +97,11 @@ by default set
         copying pcapy.html -> C:\python27\share\doc\pcapy
         running install_egg_info
         Writing C:\python27\Lib\site-packages\pcapy-0.10.5-py2.7.egg-info
+
+  **IF YOU ARE EXPERIENCING ISSUES BUILDING PCAPY:**
+  * You may need to modify pcapy's setup.py with the locations of WpdPack Include and Lib directories from "c:\devel\oss\wpdpack\Include" to "C:\sulley_build\WpdPack\Include" (or wherever you placed yours)
+  * After running setup.py build_ext -c mingw32, if you get an error saying "gcc: error: file not found" you may need to copy "C:\mingw32\lib\libw2_32.a" to "C:\sulley_build\WpdPack\Lib\"
+  * If you still receive an error saying "gcc: error: unrecognized command line option '-mno-cygwin'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and change the line that says "no_cygwin = ' -mno-cygwin'" to "no_cygwin = ''". It should be on line 323
 
 14. Download and install [WinPcap](http://www.winpcap.org/install/bin/WinPcap_4_1_2.exe)
 15. Download and extract [Impacket](http://oss.coresecurity.com/repo/Impacket-0.9.6.0.zip)
