@@ -99,6 +99,8 @@ by default set
         Writing C:\python27\Lib\site-packages\pcapy-0.10.5-py2.7.egg-info
 
   **IF YOU ARE EXPERIENCING ISSUES BUILDING PCAPY:**
+  * You may also need to install MinGw's g++ package since pcapy is compiling c++ code. Without
+  you will get Errors about: "No such file or directory"
   * You may need to modify pcapy's setup.py with the locations of WpdPack Include and Lib directories from "c:\devel\oss\wpdpack\Include" to "C:\sulley_build\WpdPack\Include" (or wherever you placed yours)
   * After running setup.py build_ext -c mingw32, if you get an error saying "gcc: error: file not found" you may need to copy "C:\mingw32\lib\libw2_32.a" to "C:\sulley_build\WpdPack\Lib\"
   * If you still receive an error saying "gcc: error: unrecognized command line option '-mno-cygwin'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and change the line that says "no_cygwin = ' -mno-cygwin'" to "no_cygwin = ''". It should be line 323
