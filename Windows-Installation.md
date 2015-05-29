@@ -70,7 +70,7 @@ by default set
              [-l|--log_level LEVEL]    log level (default 1), increase for more verbosity
              [--port PORT]             TCP port to bind this agent to
 
-11. Download and extract [PCapy](http://oss.coresecurity.com/repo/pcapy-0.10.5.zip)
+11. Download and extract [PCapy](https://github.com/CoreSecurity/pcapy)
 12. Download and extract [WinPcap Dev Kit](http://www.winpcap.org/install/bin/WpdPack_4_1_2.zip) (I put mine in C:\sulley_build\WpdPack)
 13. Build PCapy (pointing to WinPcap's include and lib directories) and install it
 
@@ -107,7 +107,7 @@ by default set
   * Lastly, if you receive the error "g++: error: unrecognized command line option '--output-lib'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and comment out the line that says "extra_preargs.extend(["--output-lib", lib_file])". Should be line 225
 
 14. Download and install [WinPcap](http://www.winpcap.org/install/bin/WinPcap_4_1_2.exe)
-15. Download and extract [Impacket](http://oss.coresecurity.com/repo/Impacket-0.9.6.0.zip)
+15. Download and extract [Impacket](https://github.com/CoreSecurity/impacket)
 16. Install Impacket
 
         C:\sulley_build\Impacket-0.9.6.0>python setup.py install
