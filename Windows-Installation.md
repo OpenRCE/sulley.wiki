@@ -106,7 +106,7 @@ by default set
   * If you still receive an error saying "gcc: error: unrecognized command line option '-mno-cygwin'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and change the line that says "no_cygwin = ' -mno-cygwin'" to "no_cygwin = ''". It should be line 323
   * Lastly, if you receive the error "g++: error: unrecognized command line option '--output-lib'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and comment out the line that says "extra_preargs.extend(["--output-lib", lib_file])". Should be line 225
 
-14. Download and install [WinPcap](http://www.winpcap.org/install/bin/WinPcap_4_1_2.exe)
+14. Download and install [WinPcap](https://www.winpcap.org/install/)
 15. Download and extract [Impacket](https://github.com/CoreSecurity/impacket)
 16. Install Impacket
 
