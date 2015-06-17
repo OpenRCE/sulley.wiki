@@ -2,9 +2,11 @@
 
 **Thanks to [louppen](http://louppen.wordpress.com/2011/06/22/installing-the-sulley-fuzzer-framework-on-windows-xp-professional-the-trial-and-error-way/) for the great starting point!**
 
-1. Download and install [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download)
-  - Make sure to use pre-packaged repo catalogs and the old version! PyDasm barfs when compiling because MinGW32 removed support for -mno-cygwin! [Bug Report](http://bugs.python.org/issue12641)
-   - Some workaround for the -mno-cygwin Bug If you having issues with the '-mno-cygwin' [gccbinarys](https://github.com/develersrl/gccwinbinaries)
+1. Download and install [MinGW](http://sourceforge.net/projects/mingw/)
+   - Warning: PyDasm barfs when compiling because MinGW32 removed support for -mno-cygwin! See [Bug Report](http://bugs.python.org/issue12641) for details. Workaround options:
+      - Implement the workaround described in step 8 for building pydasm.
+      - Use pre-packaged repo catalogs and an old version like [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download) [dead link].
+      - Use a prepackaged setup with workarounds like [gccwinbinaries](https://github.com/develersrl/gccwinbinaries)
   - On the "Select Components" dialog check C++ Compiler and ObjC Compiler in addition to selected 
 by default set
 2. Download and install [Python 2.7](http://www.python.org/ftp/python/2.7.2/python-2.7.2.msi) ([x64](http://www.python.org/ftp/python/2.7.2/python-2.7.2.amd64.msi))
@@ -35,7 +37,7 @@ by default set
         Writing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
 
 7. Download and extract [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
-8. Build the extension and install it (beware of gcc version 4.7.x removed support for -mno-cygwin, see http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix)
+8. Build the extension and install it (beware that gcc version 4.7.x removed support for -mno-cygwin, see http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix)
 
         C:\sulley_build\libdisasm\pydasm>python setup.py build_ext -c mingw32
         running build_ext
