@@ -4,9 +4,10 @@
 
 1. Download and install [MinGW](http://sourceforge.net/projects/mingw/)
    - Warning: PyDasm barfs when compiling because MinGW32 removed support for -mno-cygwin! See [Bug Report](http://bugs.python.org/issue12641) for details. Workaround options:
+      - [Easiest] Use a newer version of Python, like 2.7.8. Python 2.7.10 seems to have other issues though.
       - Implement the workaround described in step 8 for building pydasm.
-      - Use pre-packaged repo catalogs and an old version like [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download) [dead link].
-      - Use a prepackaged setup with workarounds like [gccwinbinaries](https://github.com/develersrl/gccwinbinaries)
+      - Use pre-packaged repo catalogs and an old MinGW version like [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download) [dead link].
+      - Use a prepackaged MinGW setup with workarounds like [gccwinbinaries](https://github.com/develersrl/gccwinbinaries)
   - On the "Select Components" dialog check C++ Compiler and ObjC Compiler in addition to selected 
 by default set
 2. Download and install [Python 2.7](http://www.python.org/ftp/python/2.7.2/python-2.7.2.msi) ([x64](http://www.python.org/ftp/python/2.7.2/python-2.7.2.amd64.msi))
@@ -37,7 +38,10 @@ by default set
         Writing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
 
 7. Download and extract [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
-8. Build the extension and install it (beware that gcc version 4.7.x removed support for -mno-cygwin, see http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix)
+8. Build the extension and install it
+
+    Note: Beware that gcc version 4.7.x removed support for -mno-cygwin, which will be a problem in some versions of Python. See http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix. Python 2.7.8 is known to work out of the box without a patch.
+
 
         C:\sulley_build\libdisasm\pydasm>python setup.py build_ext -c mingw32
         running build_ext
