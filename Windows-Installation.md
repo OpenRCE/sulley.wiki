@@ -105,6 +105,7 @@ by default set
         Writing C:\python27\Lib\site-packages\pcapy-0.10.5-py2.7.egg-info
 
   **IF YOU ARE EXPERIENCING ISSUES BUILDING PCAPY:**
+  * You may need to install [setuptools](https://pypi.python.org/pypi/setuptools)
   * You may also need to install MinGw's g++ package since pcapy is compiling c++ code. Without
   you will get Errors about: "No such file or directory"
   * You may need to modify pcapy's setup.py with the locations of WpdPack Include and Lib directories from "c:\devel\oss\wpdpack\Include" to "C:\sulley_build\WpdPack\Include" (or wherever you placed yours)
