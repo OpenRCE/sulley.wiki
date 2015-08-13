@@ -153,6 +153,7 @@ by default set
 
 17. Start fuzzing! :)
 
-Notes for Sulley 2.0:
+## Notes for Sulley 2.0
+
 Network monitor requires pcapy, pydot, tornado, and flask. I found this easier to do on Ubuntu. If you know how to install Tornado on Windows, please edit here. :)
- - sudo apt-get install python-pcapy python-pydot python-tornado python-flask
+ - `sudo apt-get install python-pcapy python-pydot python-tornado python-flask`
