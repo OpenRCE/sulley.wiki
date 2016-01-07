@@ -2,7 +2,7 @@
 
 **Thanks to [louppen](http://louppen.wordpress.com/2011/06/22/installing-the-sulley-fuzzer-framework-on-windows-xp-professional-the-trial-and-error-way/) for the great starting point!**
 
-1. Download and install [MinGW](http://sourceforge.net/projects/mingw/)
+1. Download and install [MinGW](http://sourceforge.net/projects/mingw/) | [MingGW Precompiled Binaries (Recommended)](https://github.com/develersrl/gccwinbinaries/releases/download/v1.1/gcc-mingw-4.3.3-setup.exe)
    - Warning: PyDasm errors when compiling because MinGW32 removed support for -mno-cygwin! See [Bug Report](http://bugs.python.org/issue12641) for details. Workaround options:
       - [Easiest] Use a newer version of Python, like 2.7.9. Python 2.7.10 seems to have other issues though.
       - Implement the workaround described in step 8 for building pydasm.
