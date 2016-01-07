@@ -14,8 +14,9 @@
      * mingw32-gcc-g++ - C++ Compiler
      * mingw32-gcc-objc - Objective-C Compiler
 
-2. Download and install [Python 2.7.9](https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi) ([x64](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi))
-3. Download and install Git | [Git - Latest](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git) | [Git - XP SP2 x86] (http://msysgit.googlecode.com/files/Git-1.7.4-preview20110204.exe)   | [TortoiseGit - Latest](https://tortoisegit.org/download/) | [TortoiseGit - XP SP2 x86](https://download.tortoisegit.org/tgit/1.7.2.0/) |
+2. Install **Python 2.7.9** [Python 2.7.9](https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi) ([x64](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi))
+3. Install **Git** | [Git - Latest](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git) | [Git - XP SP2 x86] (http://msysgit.googlecode.com/files/Git-1.7.4-preview20110204.exe)  
+   (Optional) TortoiseGit | [TortoiseGit - Latest](https://tortoisegit.org/download/) | [TortoiseGit - XP SP2 x86](https://download.tortoisegit.org/tgit/1.7.2.0/) |
 
 4. Update $PATH to include Python27, MinGW\bin, and Git\cmd  [KB article](http://support.microsoft.com/kb/310519)  
 
