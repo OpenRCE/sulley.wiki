@@ -50,11 +50,11 @@
 
     Note: Beware that gcc version 4.7.x removed support for -mno-cygwin, which will be a problem in some versions of Python. See http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix. Python 2.7.8 is known to work out of the box without a patch.
 
-
         C:\sulley_build\libdisasm\pydasm>python setup.py build_ext -c mingw32
         running build_ext
         building 'pydasm' extension
-        ...snip...
+        ...snip...  
+
         C:\sulley_build\libdisasm\pydasm>python setup.py install
         running install
         running build
