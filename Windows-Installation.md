@@ -3,17 +3,24 @@
 **Thanks to [louppen](http://louppen.wordpress.com/2011/06/22/installing-the-sulley-fuzzer-framework-on-windows-xp-professional-the-trial-and-error-way/) for the great starting point!**
 
 1. Download and install [MinGW](http://sourceforge.net/projects/mingw/)
-   - Warning: PyDasm barfs when compiling because MinGW32 removed support for -mno-cygwin! See [Bug Report](http://bugs.python.org/issue12641) for details. Workaround options:
-      - [Easiest] Use a newer version of Python, like 2.7.8. Python 2.7.10 seems to have other issues though.
+   - Warning: PyDasm errors when compiling because MinGW32 removed support for -mno-cygwin! See [Bug Report](http://bugs.python.org/issue12641) for details. Workaround options:
+      - [Easiest] Use a newer version of Python, like 2.7.9. Python 2.7.10 seems to have other issues though.
       - Implement the workaround described in step 8 for building pydasm.
       - Use pre-packaged repo catalogs and an old MinGW version like [MinGW Compilier v20101030](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/mingw-get-inst-20101030/mingw-get-inst-20101030.exe/download) [dead link].
       - Use a prepackaged MinGW setup with workarounds like [gccwinbinaries](https://github.com/develersrl/gccwinbinaries)
-  - On the "Select Components" dialog check C++ Compiler and ObjC Compiler in addition to selected 
-by default set
-2. Download and install [Python 2.7](http://www.python.org/ftp/python/2.7.2/python-2.7.2.msi) ([x64](http://www.python.org/ftp/python/2.7.2/python-2.7.2.amd64.msi))
-3. Download and install [Git for windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
- - Make sure it adds git to your path variable!
-4. Update $PATH to include C:\Python27 and C:\MinGW\bin [KB article](http://support.microsoft.com/kb/310519)
+
+  - On the **MingGW Installation Manager** select:
+     * mingw32-base - Base Package
+     * mingw32-gcc-g++ - C++ Compiler
+     * mingw32-gcc-objc - Objective-C Compiler
+
+2. Download and install [Python 2.7.9](https://www.python.org/ftp/python/2.7.9/python-2.7.9.msi) ([x64](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi))
+3. Download and install Git | [Git - Latest](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git) | [Git - XP SP2 x86] (http://msysgit.googlecode.com/files/Git-1.7.4-preview20110204.exe)   | [TortoiseGit - Latest](https://tortoisegit.org/download/) | [TortoiseGit - XP SP2 x86](https://download.tortoisegit.org/tgit/1.7.2.0/) |
+
+4. Update $PATH to include Python27, MinGW\bin, and Git\cmd  [KB article](http://support.microsoft.com/kb/310519)  
+
+   `SET PATH=%PATH%;C:\Python27;C:\MinGW\bin;C:\Program Files\Git\cmd`
+
 5. Checkout pydbg
 
         C:\sulley_build>git clone https://Fitblip@github.com/Fitblip/pydbg.git
