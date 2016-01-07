@@ -45,7 +45,7 @@
         Removing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
         Writing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
 
-7. Download **libdasm** [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
+7. Download [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
 8. Build the extension and install it
 
     Note: Beware that gcc version 4.7.x removed support for -mno-cygwin, which will be a problem in some versions of Python. See http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix. Python 2.7.8 is known to work out of the box without a patch.
@@ -64,7 +64,7 @@
         running install_egg_info
         Writing C:\python27\Lib\site-packages\pydasm-1.5-py2.7.egg-info
 
-9. Checkout Sulley
+9. Checkout **Sulley**
 
         C:\sulley_build>git clone https://github.com/OpenRCE/sulley.git
         Cloning into 'sulley'...
@@ -74,7 +74,7 @@
         Receiving objects: 100% (148/148), 267.03 KiB, done.
         Resolving deltas: 100% (53/53), done.
 
-10. Make sure process_monitor.py works (no import errors)
+10. Make sure _process_monitor.py_ works (no import errors)
 
          C:\sulley_build\sulley>python process_monitor.py
          ERR> USAGE: process_monitor.py
@@ -84,9 +84,9 @@
              [-l|--log_level LEVEL]    log level (default 1), increase for more verbosity
              [--port PORT]             TCP port to bind this agent to
 
-11. Download and extract [PCapy](https://github.com/CoreSecurity/pcapy)
-12. Download and extract [WinPcap Dev Kit](http://www.winpcap.org/install/bin/WpdPack_4_1_2.zip) (I put mine in C:\sulley_build\WpdPack)
-13. Build PCapy (pointing to WinPcap's include and lib directories) and install it
+11. Download [PCapy](https://github.com/CoreSecurity/pcapy)
+12. Download [WinPcap Dev Kit](http://www.winpcap.org/install/bin/WpdPack_4_1_2.zip) (I put mine in C:\sulley_build\WpdPack)
+13. Build **PCapy** (pointing to WinPcap's include and lib directories) and install it
 
         C:\sulley_build\pcapy-0.10.5>python setup.py build_ext -c mingw32 -I "C:\sulley_build\WpdPack\Include" -L "C:\sulley_build\WpdPack\Lib"
         running build_ext
@@ -121,8 +121,8 @@
   * If you still receive an error saying "gcc: error: unrecognized command line option '-mno-cygwin'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and change the line that says "no_cygwin = ' -mno-cygwin'" to "no_cygwin = ''". It should be line 323
   * Lastly, if you receive the error "g++: error: unrecognized command line option '--output-lib'", open "C:\Python27\Lib\distutils\cygwincompiler.py" and comment out the line that says "extra_preargs.extend(["--output-lib", lib_file])". Should be line 225
 
-14. Download and install [WinPcap](https://www.winpcap.org/install/)
-15. Download and extract [Impacket](https://github.com/CoreSecurity/impacket)
+14. Install [WinPcap](https://www.winpcap.org/install/)
+15. Download [Impacket](https://github.com/CoreSecurity/impacket)
 16. Install Impacket
 
         C:\sulley_build\Impacket-0.9.6.0>python setup.py install
@@ -143,7 +143,7 @@
         creating build\lib\impacket\dcerpc
         ...snip...
 
-17. Check to make sure network_monitor.py works
+17. Check to make sure _network_monitor.py_ works
 
         C:\sulley_build\sulley>python network_monitor.py
         ERR> USAGE: network_monitor.py
