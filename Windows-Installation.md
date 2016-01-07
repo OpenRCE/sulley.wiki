@@ -22,7 +22,7 @@
 
    `SET PATH=%PATH%;C:\Python27;C:\MinGW\bin;C:\Program Files\Git\cmd`
 
-5. Checkout pydbg
+5. Checkout **pydbg**
 
         C:\sulley_build>git clone https://Fitblip@github.com/Fitblip/pydbg.git
         Cloning into 'pydbg'...
@@ -31,7 +31,7 @@
         remote: Total 17 (delta 4), reused 17 (delta 4)
         Unpacking objects: 100% (17/17), done.
 
-6. Build pydbg
+6. Build **pydbg**
 
         C:\sulley_build\pydbg>python setup.py install
         running install
@@ -45,7 +45,7 @@
         Removing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
         Writing C:\python27\Lib\site-packages\pydbg-0.0.0-py2.7.egg-info
 
-7. Download and extract [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
+7. Download **libdasm** [libdasm](http://libdasm.googlecode.com/files/libdasm-beta.zip)
 8. Build the extension and install it
 
     Note: Beware that gcc version 4.7.x removed support for -mno-cygwin, which will be a problem in some versions of Python. See http://stackoverflow.com/q/6034390/333353 and https://gist.github.com/4466320 for a fix. Python 2.7.8 is known to work out of the box without a patch.
