@@ -24,7 +24,7 @@
 
 5. Checkout **pydbg**
 
-        C:\sulley_build>git clone https://github.com/OpenRCE/pydbg.git
+        C:\sulley_build>git clone https://github.com/Fitblip/pydbg.git
         Cloning into 'pydbg'...
         remote: Counting objects: 17, done.
         remote: Compressing objects: 100% (12/12), done.
